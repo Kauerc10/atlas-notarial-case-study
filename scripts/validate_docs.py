@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 MARKDOWN_FILES = tuple(ROOT.rglob("*.md"))
 LINK_PATTERN = re.compile(r"\[[^\]]+\]\((?!https?://|mailto:|#)([^)#]+)(?:#[^)]*)?\)")
 FORBIDDEN_PATTERNS = {
-    "tenant identifier": re.compile(r"cartorio-gaya-itoupava", re.IGNORECASE),
+    "tenant identifier": re.compile(r"\bcartorio-[a-z0-9]+(?:-[a-z0-9]+)+\b", re.IGNORECASE),
     "Firebase endpoint": re.compile(r"firebaseio\.com", re.IGNORECASE),
     "Google API key": re.compile(r"AIza[0-9A-Za-z_-]{10,}"),
     "GitHub token": re.compile(r"gh[pousr]_[0-9A-Za-z_]{20,}", re.IGNORECASE),
