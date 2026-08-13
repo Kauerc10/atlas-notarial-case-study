@@ -4,6 +4,15 @@
 
 [Produto](https://atlasnotarial.com.br) · [Limites de publicação](#limites-de-publicação) · [Segurança](./SECURITY.md)
 
+## Navegação
+
+| Documento | Leitura |
+| --- | --- |
+| [Arquitetura](./docs/architecture.md) | Contextos de dados, fluxos de autorização e trade-offs do multi-tenancy. |
+| [Modelo de segurança](./docs/security-model.md) | Responsabilidades por camada, defesa em profundidade e operações sensíveis. |
+| [Decisões de engenharia](./docs/decisions.md) | Registro conciso das decisões que orientam a evolução do produto. |
+| [Qualidade e entrega](./docs/quality-and-delivery.md) | Estratégia de validação, limites de evidência e automação deste repositório. |
+
 ## Visão geral
 
 O Atlas Notarial concentra ferramentas operacionais, comunicação interna e administração em um único ambiente para cartórios. O objetivo é substituir documentos dispersos, consultas repetitivas e conferências manuais por fluxos digitais organizados, preservando a revisão profissional onde ela continua necessária.
@@ -85,6 +94,8 @@ O projeto privado mantém uma cancela de validação com testes automatizados, v
 - proteção contra exclusão de ambiente histórico.
 
 O resultado operacional mais direto aparece em um fluxo de formatação de dados: campos automatizados deixam de ser transcritos manualmente e chegam organizados para revisão. A automação não elimina a conferência profissional do documento final.
+
+Detalhes sobre o modelo de validação e a diferença entre evidência técnica e alegação mensurável estão em [Qualidade e entrega](./docs/quality-and-delivery.md).
 
 ## Stack
 
